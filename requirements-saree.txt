@@ -1,0 +1,42 @@
+torch==2.0.1
+torchvision==0.15.2
+torchaudio==2.0.2
+torchmetrics==1.2.1
+pytorch-cuda==11.8
+
+# Core dependencies
+transformers==4.36.2
+diffusers==0.25.0
+accelerate==0.25.0
+Pillow==10.1.0
+numpy==1.24.3
+opencv-python==4.8.1.78
+scipy==1.11.1
+
+# Model & Training
+bitsandbytes==0.39.0
+einops==0.7.0
+safetensors==0.4.0
+
+# Utilities
+tqdm==4.66.1
+omegaconf==2.3.0
+pyyaml==6.0
+
+# Web Interface
+gradio==4.24.0
+
+# Detection & Parsing
+fvcore==0.1.3.post20221221
+cloudpickle==3.0.0
+pycocotools==2.0.7
+
+# Image Processing
+basicsr==1.4.2
+av==10.0.0
+onnxruntime==1.16.2
+
+# Development (optional)
+# pytest==7.4.3
+# black==23.12.1
+# flake8==6.1.0
